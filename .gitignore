@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/start.cmd
+!/overnight.cmd
+!/app.py
+!/lab.py
+!/market.py
+!/engine.py
+!/build_panel.py
+!/model.py
+!/research.py
+!/night.py
+!/test_model.py
+!/test_system.py
+!/.gitattributes
